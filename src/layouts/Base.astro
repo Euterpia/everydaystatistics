@@ -18,8 +18,8 @@ const {
 } = Astro.props;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 const ogImageURL = new URL(ogImage, Astro.site);
-const fullTitle = title === 'Everyday Statistics' ? title : `${title} — Everyday Statistics`;
-const ogImageAlt = 'Everyday Statistics — how to read a number without being lied to. Statistical self-defence.';
+const fullTitle = title === 'Everyday Statistics' ? title : `${title} | Everyday Statistics`;
+const ogImageAlt = 'Everyday Statistics: how to read a number without being lied to. Statistical self-defence.';
 const robotsContent = noindex
   ? 'noindex, follow'
   : 'index, follow, max-image-preview:large, max-snippet:-1';

@@ -14,8 +14,8 @@ allUnits.sort((a, b) => {
 const areas = [
   { id: 0, label: 'Level 0', title: 'Zero-Knowledge On-Ramp', desc: 'Five units. No prior knowledge required. Numbers at scale, percentages, the three averages, graphs, and intuitive risk.' },
   { id: 1, label: 'Area 1', title: 'Foundations', desc: 'Probability, uncertainty, and the laws of chance. The philosophical and intuitive bedrock.' },
-  { id: 2, label: 'Area 2', title: 'Measurement and Its Limits', desc: 'The formal toolkit — sampling, distributions, confidence intervals, p-values, and the replication crisis.' },
-  { id: 3, label: 'Area 3', title: 'Applied Detection', desc: 'Twelve specific tricks used in medicine, politics, finance, and science — with real examples and a detection test for each.' },
+  { id: 2, label: 'Area 2', title: 'Measurement and Its Limits', desc: 'The formal toolkit: sampling, distributions, confidence intervals, p-values, and the replication crisis.' },
+  { id: 3, label: 'Area 3', title: 'Applied Detection', desc: 'Twelve specific tricks used in medicine, politics, finance, and science, with real examples and a detection test for each.' },
   { id: 4, label: 'Area 4', title: 'The Anti-Curriculum', desc: 'How human beings fail at statistical reasoning, and the correction for each failure. Ends with Bayes as the synthesis.' },
 ];
 
@@ -28,7 +28,7 @@ const courseSchema = {
   '@type': 'Course',
   name: 'Everyday Statistics',
   description:
-    'A free curriculum of 44 units across five areas — from zero prior knowledge to statistical self-defence. About fifteen minutes a day for roughly ten weeks.',
+    'A free curriculum of 44 units across five areas, from zero prior knowledge to statistical self-defence. About fifteen minutes a day for roughly ten weeks.',
   url: 'https://everydaystatistics.com/curriculum/',
   inLanguage: 'en-GB',
   isAccessibleForFree: true,
@@ -56,7 +56,7 @@ const courseSchema = {
 
 <Base
   title="Curriculum"
-  description="The full Everyday Statistics curriculum — 44 units across five areas, from zero prior knowledge to statistical self-defence."
+  description="The full Everyday Statistics curriculum: 44 units across five areas, from zero prior knowledge to statistical self-defence."
 >
   <script type="application/ld+json" set:html={JSON.stringify(courseSchema)} slot="head" />
   <div class="eds-main eds-main--wide">
