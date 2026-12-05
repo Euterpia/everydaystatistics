@@ -1,0 +1,60 @@
+---
+import Base from '../layouts/Base.astro';
+import SignupForm from '../components/SignupForm.astro';
+import { Content, frontmatter } from '../companions/how-much-should-this-change-my-mind.md';
+
+const canonicalUrl = 'https://everydaystatistics.com/how-much-should-this-change-my-mind/';
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": ["Article", "LearningResource"],
+  "headline": frontmatter.title,
+  "description": frontmatter.summary,
+  "url": canonicalUrl,
+  "image": "https://everydaystatistics.com/og-image.jpg",
+  "inLanguage": "en-GB",
+  "isAccessibleForFree": true,
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "educationalLevel": "Beginner",
+  "learningResourceType": "Article",
+  "teaches": "Bayesian reasoning by counting",
+  "isPartOf": {
+    "@type": "Course",
+    "name": "Everyday Statistics",
+    "url": "https://everydaystatistics.com/curriculum/",
+    "provider": { "@type": "Organization", "name": "Everyday Statistics", "url": "https://everydaystatistics.com" }
+  },
+  "author": { "@type": "Organization", "name": "EverydayStatistics.com", "url": "https://everydaystatistics.com" },
+  "publisher": { "@type": "Organization", "name": "Everyday Statistics", "url": "https://everydaystatistics.com" },
+  "timeRequired": "PT15M",
+  "competencyRequired": ["https://everydaystatistics.com/unit/1-7/"],
+};
+---
+
+<Base title={frontmatter.title} description={frontmatter.summary} ogType="article">
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} slot="head" />
+
+  <div class="eds-main eds-main--narrow">
+
+    <header class="eds-lessonheader">
+      <div class="eyebrow">Companion piece · Bayes</div>
+      <h1>{frontmatter.title}</h1>
+      <p class="lede">{frontmatter.summary}</p>
+      <div class="eds-lessonheader__meta">
+        <span class="chip chip--source">Reading time · 15 min</span>
+      </div>
+      <div class="eds-lessonheader__prereqs">
+        <span>Goes with:</span>
+        <a href="/unit/1-7">Unit 1.7</a>
+        <a href="/unit/4-9">Unit 4.9</a>
+      </div>
+    </header>
+
+    <article class="prose eds-prose">
+      <Content />
+    </article>
+
+    <SignupForm variant="unit" />
+
+  </div>
+</Base>

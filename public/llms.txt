@@ -26,6 +26,10 @@ The Pareto centre of the curriculum. Twelve units each built around a specific m
 ### Area 4: The Anti-Curriculum
 How human beings fail at statistical reasoning: availability, base rate neglect, conjunction fallacy, gambler's fallacy, anchoring, overconfidence, and the representativeness heuristic. Bayes' theorem as the formal synthesis and corrective. Starts at [Unit 4.1, The Availability Heuristic](https://everydaystatistics.com/unit/4-1).
 
+## Companion pieces
+
+- [How Much Should This Change My Mind?](https://everydaystatistics.com/how-much-should-this-change-my-mind) - Bayesian reasoning done by counting: the base rate, what makes evidence worth anything, why total certainty cannot be moved by any evidence, and the limits of the method. Goes with Units 1.7 and 4.9.
+
 ## Tier 1 concepts
 
 Eight concepts that cover roughly 80% of the statistical manipulation encountered in ordinary public life. Each is a single unit in the curriculum and also appears in the reference library.
